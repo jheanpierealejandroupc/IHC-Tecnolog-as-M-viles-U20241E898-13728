@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hotel Park Plaza — Lujo & Exclusividad</title>
+
+    <!-- Tipografía elegante -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <meta
+      name="description"
+      content="Hotel Park Plaza — experiencia de lujo con atención premium, habitaciones de alta gama y servicios exclusivos."
+    />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <div class="brand">
+          <img
+            src="imagenes/logo.png"
+            alt="Logo Hotel Park Plaza"
+            class="logo"
+          />
+          <div class="brand-text">
+            <h1>Hotel Park Plaza</h1>
+            <p class="tagline">Lujo · Confort · Exclusividad</p>
+          </div>
+        </div>
+
+        <button
+          id="btn-toggle-nav"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Abrir menú"
+        >
+          ☰
+        </button>
+
+        <nav
+          id="primary-nav"
+          class="primary-nav"
+          role="navigation"
+          aria-label="Menú principal"
+        >
+          <ul class="menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#habitaciones">Habitaciones</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#reservas">Reservas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+      <section id="inicio" class="hero" aria-labelledby="hero-title">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <h2 id="hero-title">Bienvenido a Hotel Park Plaza</h2>
+          <p class="lead">
+            Vive el confort y la elegancia en el corazón de la ciudad. Reserva
+            una experiencia diseñada para huéspedes que exigen lo mejor.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#reservas">Reservar ahora</a>
+            <a class="btn btn-outline" href="#habitaciones">Ver habitaciones</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- HABITACIONES -->
+      <section
+        id="habitaciones"
+        class="section container"
+        aria-labelledby="habitaciones-title"
+      >
+        <h3 id="habitaciones-title">Nuestras Habitaciones</h3>
+        <p class="section-intro">
+          Espacios diseñados para tu descanso: lujo, privacidad y detalles
+          exclusivos.
+        </p>
+
+        <div class="grid rooms-grid">
+          <article class="card room">
+            <img
+              src="imagenes/room-lux.jpg"
+              alt="Habitación Lux"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <h4>Habitación Lux</h4>
+              <p>
+                Diseño contemporáneo, cancelación flexible y amenities premium.
+              </p>
+              <div class="card-actions">
+                <button class="btn btn-sm" data-room="Lux">Reservar</button>
+                <button
+                  class="btn btn-link"
+                  aria-label="Más información de Lux"
+                >
+                  Más info
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card room">
+            <img
+              src="imagenes/room-deluxe.jpg"
+              alt="Habitación Deluxe"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <h4>Habitación Deluxe</h4>
+              <p>
+                Perfecta para familias o alojamiento extendido con servicios
+                exclusivos.
+              </p>
+              <div class="card-actions">
+                <button class="btn btn-sm" data-room="Deluxe">Reservar</button>
+                <button class="btn btn-link">Más info</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card room">
+            <img
+              src="imagenes/room-suite.jpg"
+              alt="Suite Presidencial"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <h4>Suite Presidencial</h4>
+              <p>Espacio amplio, vista panorámica y servicio VIP 24/7.</p>
+              <div class="card-actions">
+                <button class="btn btn-sm" data-room="Suite">Reservar</button>
+                <button class="btn btn-link">Más info</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SERVICIOS -->
+      <section
+        id="servicios"
+        class="section pale"
+        aria-labelledby="servicios-title"
+      >
+        <div class="container">
+          <h3 id="servicios-title">Servicios Premium</h3>
+          <div class="grid services-grid">
+            <div class="service">
+              <h4>Spa & Bienestar</h4>
+              <p>Tratamientos exclusivos y zona de relajación.</p>
+            </div>
+            <div class="service">
+              <h4>Restaurante Gourmet</h4>
+              <p>Cocina internacional con ingredientes de primer nivel.</p>
+            </div>
+            <div class="service">
+              <h4>Salas de Eventos</h4>
+              <p>
+                Espacios para congresos y celebraciones con equipamiento
+                moderno.
+              </p>
+            </div>
+            <div class="service">
+              <h4>Transporte & Concierge</h4>
+              <p>Asistencia personalizada 24 horas para todos tus planes.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESERVAS -->
+      <section
+        id="reservas"
+        class="section container"
+        aria-labelledby="reservas-title"
+      >
+        <h3 id="reservas-title">Reserva tu estancia</h3>
+        <p class="section-intro">
+          Completa el formulario y te confirmaremos disponibilidad.
+        </p>
+
+        <div class="grid reservation-grid">
+          <form id="reservaForm" class="card form-card" novalidate>
+            <h4 class="form-title">Formulario de Reservas</h4>
+
+            <div class="form-row">
+              <label for="nombre">Nombre completo</label>
+              <input
+                id="nombre"
+                name="nombre"
+                type="text"
+                required
+                minlength="2"
+                placeholder="Ej. Ana López"
+              />
+              <span
+                class="validation-msg"
+                id="error-nombre"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Correo electrónico</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                placeholder="tucorreo@ejemplo.com"
+              />
+              <span
+                class="validation-msg"
+                id="error-email"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <div class="form-row">
+              <label for="telefono">Teléfono</label>
+              <input
+                id="telefono"
+                name="telefono"
+                type="tel"
+                pattern="^[0-9+()\- \]{7,}$"
+                placeholder="+51 9 1234 5678"
+              />
+              <span
+                class="validation-msg"
+                id="error-telefono"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <div class="form-row split">
+              <div>
+                <label for="fecha-entrada">Fecha de entrada</label>
+                <input
+                  id="fecha-entrada"
+                  name="fechaEntrada"
+                  type="date"
+                  required
+                />
+              </div>
+              <div>
+                <label for="fecha-salida">Fecha de salida</label>
+                <input
+                  id="fecha-salida"
+                  name="fechaSalida"
+                  type="date"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row split">
+              <div>
+                <label for="habitacion">Tipo de habitación</label>
+                <select id="habitacion" name="habitacion" required>
+                  <option value="">Seleccione</option>
+                  <option value="Lux">Habitación Lux</option>
+                  <option value="Deluxe">Habitación Deluxe</option>
+                  <option value="Suite">Suite Presidencial</option>
+                </select>
+              </div>
+              <div>
+                <label for="huespedes">Huéspedes</label>
+                <input
+                  id="huespedes"
+                  name="huespedes"
+                  type="number"
+                  min="1"
+                  max="10"
+                  value="2"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="comentarios"
+                >Comentarios / Peticiones especiales</label
+              >
+              <textarea
+                id="comentarios"
+                name="comentarios"
+                rows="3"
+                placeholder="Ej. Cuna para bebé, check-in temprano..."
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                Enviar Reserva
+              </button>
+              <button type="reset" class="btn btn-outline">Limpiar</button>
+            </div>
+
+            <div
+              id="reservaSuccess"
+              class="success-message"
+              role="status"
+              aria-live="polite"
+              hidden
+            >
+              ¡Solicitud enviada! Te contactaremos en breve.
+            </div>
+          </form>
+
+          <aside class="card contact-card" aria-labelledby="contacto-title">
+            <h4 id="contacto-title">Contacto & Ubicación</h4>
+            <p>📍 Av. Legend 1234, Miraflores, Lima — Perú</p>
+            <p>📞 (01) 456-7890</p>
+            <p>✉️ atencion@hotelparkplaza.pe</p>
+
+            <div class="mini-cta">
+              <a href="#" class="btn btn-sm btn-primary">Llámanos</a>
+              <a href="#" class="btn btn-sm btn-outline">Ver mapa</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p>
+            © <span id="year"></span> Hotel Park Plaza — Todos los derechos
+            reservados
+          </p>
+          <nav aria-label="Enlaces del pie">
+            <ul class="footer-links">
+              <li><a href="#">Términos</a></li>
+              <li><a href="#">Privacidad</a></li>
+              <li><a href="#">Trabaja con nosotros</a></li>
+            </ul>
+          </nav>
+        </div>
+      </footer>
+    </main>
+
+    <script src="app.js" defer></script>
+    <!-- PIE DE PAGINA -->
+
+    <section id="footer">
+      <footer class="footer">
+        <div class="footer-container">
+          <!-- Logo y nombre de sitio -->
+          <div class="footer-brand">
+            <img
+              src="Imagenes/senati-logo.png"
+              alt="Logo"
+              class="footer-logo"
+            />
+            <p></p>
+            <small>© 2025 Todos los derechos reservados</small>
+          </div>
+
+          <!-- Enlaces legales -->
+          <div class="footer-links">
+            <h4>Legal</h4>
+            <a href="/Documentos/3.politica-privacidad.pdf"
+              >Política de Privacidad</a
+            >
+            <!-- Dentro de href llama a un documento pdf con la poltica-->
+            <a href="#">Términos y Condiciones</a>
+            <!-- Dentro de href llama a un documento pdf con los terminos y condiciones-->
+            <a href="/Documentos/LeyProteccionDatos.pdf">Protección de Datos</a>
+          </div>
+
+          <!-- Redes sociales con íconos personalizados -->
+          <div class="footer-social">
+            <h4>Síguenos</h4>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
+                alt="Facebook"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
+                alt="Instagram"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
+                alt="LinkedIn"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
+                alt="Twitter"
+                class="social-icon"
+            /></a>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </body>
+</html>

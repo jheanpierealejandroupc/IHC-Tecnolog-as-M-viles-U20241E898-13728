@@ -1,0 +1,22 @@
+{
+  "habitaciones": [
+    {
+      "nombre": "Suite Deluxe",
+      "descripcion": "Vista al mar, jacuzzi privado y servicio de mayordomo.",
+      "precio": "$350 / noche",
+      "imagen": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "nombre": "Habitación Ejecutiva",
+      "descripcion": "Diseñada para empresarios. Incluye desayuno gourmet y área de trabajo privada.",
+      "precio": "$250 / noche",
+      "imagen": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "nombre": "Suite Presidencial",
+      "descripcion": "Exclusividad total. Spa personal y vista panorámica 360°.",
+      "precio": "$800 / noche",
+      "imagen": "https://images.unsplash.com/photo-1600047509807-ba8f99d3f22e?auto=format&fit=crop&w=900&q=80"
+    }
+  ]
+}
